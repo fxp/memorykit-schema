@@ -1,0 +1,20 @@
+{
+  "schema": "memorykit/2",
+  "content": "下次出差优先高铁",
+  "annotations": {
+    "provenance": {
+      "sourceKind": "user_statement",
+      "sourceRef": "conversation:42"
+    },
+    "temporal": {
+      "observedAt": "2026-12-08T10:00:00+08:00",
+      "validFrom": "2026-12-08T10:00:00+08:00"
+    },
+    "evidence": [
+      {
+        "ref": "conversation:42",
+        "span": "turn:7"
+      }
+    ]
+  }
+}
