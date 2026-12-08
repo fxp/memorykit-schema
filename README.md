@@ -18,6 +18,7 @@ MemoryKit 的可移植记忆记录格式。这个仓库从 [MemoryKit 参考实�
 - [研究与设计取舍](research/landscape.md)
 - [标准符合性与创新性核查](research/standards-and-novelty-audit-2026-12-08.md)
 - [主流 Agent 框架 Memory 架构对照](research/framework-memory-architectures-2026-12-08.md)
+- [Interoperable Context 公开信与 MemoryKit 对照](research/interoperable-context-2026-12-08.md)
 - [有效记录样例](examples/travel-preference.json)
 - [参考验证器](lib/validate.mjs)
 

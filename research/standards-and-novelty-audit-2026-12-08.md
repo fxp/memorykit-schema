@@ -15,6 +15,7 @@
 | [W3C PROV-O](https://www.w3.org/TR/prov-o/) | 有来源种类和证据指针，但没有 PROV 的 Entity、Activity、Agent 及其归属、派生关系的映射。 | **概念一致，不能宣称 PROV-O 兼容或符合。** |
 | [W3C OWL-Time](https://www.w3.org/TR/owl-time/) | 区分观察时间与事实有效区间，但使用自己的 JSON 字段。 | **借鉴时间维度，未实现 OWL-Time 本体。** |
 | [MCP](https://modelcontextprotocol.io/specification/2026-07-28) / [A2A](https://a2a-protocol.org/latest/specification/) | 前者标准化工具和上下文接入，后者标准化 Agent 任务与消息；已审阅的核心规范没有统一的持久记忆记录结构。 | **可作为接入通道，不能把其支持等同于记忆 schema 互操作。** |
+| [Interoperable Context 公开信](https://interoperable-context.org/letter) | OpenAI、Notion、Microsoft、NVIDIA 于 2026-12-07 倡议跨 Agent 复用用户选择的上下文，并点名 MCP、AGENTS.md、Agent Skills、Agent Plugins；明确允许记忆等内部状态留在原平台。详见[逐项对照](interoperable-context-2026-12-08.md)。 | **方向相容，尚无可供 `memorykit/2` 判定符合性的记忆格式规范。** 需要另行验证导出、授权和接入。 |
 
 ## 与现有方案的对照
 
